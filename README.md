@@ -1,41 +1,46 @@
-# Weather App 🌤️
+# 🌤️ Weather App
 
-A simple Weather Application built using HTML, CSS, and JavaScript.
+A responsive weather application built using HTML, CSS, and JavaScript with OpenWeather API integration.
 
-## Features
+## 🚀 Features
 
 - Search weather by city name
-- Display current temperature
-- Show weather condition
-- Show humidity percentage
-- Show wind speed
-- Weather icon display
-- Responsive design
+- Current location weather using GPS
+- Temperature display
+- Weather condition
+- Humidity and wind details
+- Weather icon
+- Dynamic background change
+- Live date and time
+- Recent search history
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 - OpenWeather API
+- Git & GitHub
 
-## How To Run
+## 📂 Project Structure
 
-1. Download or clone this project
-2. Open `index.html` file in browser
-3. Enter any city name
-4. Click on Search button
-5. View weather details
+Weather-App
 
-## API Used
+├── index.html  
+├── style.css  
+├── script.js  
+└── README.md  
 
-OpenWeather API
+## ▶️ How to Run
 
-API provides:
-- Temperature data
-- Weather description
-- Humidity
-- Wind information
-- Weather icons
+1. Download or clone the repository
+2. Open the project folder
+3. Open `index.html` in your browser
 
-## Project Structure
+## 🔑 API
+
+This project uses OpenWeather API for real-time weather data.
+
+## 👨‍💻 Author
+
+Traye Mondalgit status
